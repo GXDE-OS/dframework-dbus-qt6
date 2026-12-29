@@ -353,8 +353,8 @@ static QString dbusSignatureToQtType(const QString &sig) {
     if (sig == "d") return "double";
     if (sig == "y") return "uchar";
     if (sig == "q") return "ushort";
-    if (sig == "t") return "qlonglong";
-    if (sig == "x") return "qulonglong";
+    if (sig == "t") return "qulonglong";
+    if (sig == "x") return "qlonglong";
     if (sig == "n") return "short";
     if (sig == "o") return "QDBusObjectPath";
     if (sig == "g") return "QDBusSignature";
